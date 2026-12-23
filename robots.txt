@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://ebonysamlac.github.io/academic/sitemap.xml
+Sitemap: https://ebonysamlac.github.io/sitemap.xml
