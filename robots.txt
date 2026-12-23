@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://eboifeolalekan.github.io/sitemap.xml
+Sitemap: https://eboifeolalekan.github.io/academic/sitemap.xml
