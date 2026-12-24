@@ -2,16 +2,16 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: <a href='#'> Assistant Professor @ American University of Paris (AUP)</a>. Department of Computer Science, Mathematics and Environmental Science• iebo@aup.edu • IoT Security • AI • Knowledge-Based Systems Etc.
 
 profile:
   align: right
-  image: ife.jpeg
+  image: ife.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Office No: U-411</p>
+    <p>Université Campus</p>
+    <p>Paris, 75007</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
